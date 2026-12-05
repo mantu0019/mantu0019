@@ -1,3 +1,4 @@
+ 
 <div align="center">
 
 # 👋 Hi, I'm Mantu Kumar
@@ -29,7 +30,7 @@ Building scalable, modern and user-friendly web applications.
 ## 🚀 About Me
 
 - 👨‍💻 MERN Stack Developer from India.
-- 🌱 Currently learning DevOps.
+- 🌱 Currently learning DevOps and Cloud Technologies.
 - 💡 Interested in building real-world full-stack applications.
 - 🔭 Working on projects involving authentication, APIs and payment integration.
 - 💬 Ask me about JavaScript, React.js, Node.js, Express.js and MongoDB.
@@ -38,37 +39,86 @@ Building scalable, modern and user-friendly web applications.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills & Technologies
 
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css" />
-</p>
-
-### Frontend Development
+### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,gsap" />
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" />
 </p>
 
-### Backend Development
+### 🎨 Frontend Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,sass" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
+</p>
+
+### 🎬 Animation & 3D Development
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=gsap,threejs,framer" />
+</p>
+
+### ⚙️ Backend Development
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
-### Database
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb" />
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Multer-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
 </p>
 
-### Tools & Platforms
+### 🗄️ Database & Storage
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
+  <img src="https://skillicons.dev/icons?i=mongodb,redis" />
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
 </p>
+
+### 💳 Payment Integration
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" />
+</p>
+
+### 🚀 DevOps & Deployment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,vercel" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+</p>
+
+### 🔧 Development Tools & Package Managers
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,npm,vite" />
+</p>
+
+### 🧠 Computer Science & Problem Solving
+
+<p align="left">
+  <img src="https://img.shields.io/badge/DSA-JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+- Data Structures & Algorithms
+- Problem Solving with JavaScript
+- Object-Oriented Programming
+- Asynchronous JavaScript
+- API Integration
+- Authentication & Authorization
+- RESTful API Development
 
 ---
 
@@ -78,11 +128,17 @@ Building scalable, modern and user-friendly web applications.
 
 ### 🚀 DevMate
 
-Explore my project and development work.
+Explore my development projects and work.
 
 <a href="https://devmate-sooty.vercel.app/">
   <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-success?style=for-the-badge&logo=vercel" />
 </a>
+
+<br/><br/>
+
+### 💳 MERN Wallet & Payment Integration
+
+Building a wallet system with Razorpay payment integration, webhook handling and secure transactions.
 
 </div>
 
